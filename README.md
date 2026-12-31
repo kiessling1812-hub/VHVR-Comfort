@@ -126,6 +126,10 @@ Tested on: Steam Frame, VHVR 0.12.0 on the OpenXR runtime, Valheim 1.0.32 with B
 - If a VHVR update changes what a feature hooks into, that feature turns itself off with a warning in the
   BepInEx log; the others keep working.
 
+## Credits
+
+Written with AI assistance (Claude), designed and tested in VR by the author.
+
 ## Building
 
 .NET SDK 8: `dotnet build -c Release`. References come from the local Valheim install and BepInEx; the paths are in
