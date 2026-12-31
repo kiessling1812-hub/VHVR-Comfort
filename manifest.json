@@ -1,0 +1,9 @@
+{
+  "name": "VHVR_Comfort",
+  "version_number": "0.3.0",
+  "website_url": "https://github.com/kiessling1812-hub/VHVR-Comfort",
+  "description": "Comfort fixes for VHVR: steady laser pointer and bow, clicks that land where you aimed, bigger radial menus, no accidental crouching, inventory that fits the VR panel. Each feature can be switched off.",
+  "dependencies": [
+    "denikson-BepInExPack_Valheim-5.4.2360"
+  ]
+}

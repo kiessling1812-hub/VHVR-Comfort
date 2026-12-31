@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- BepInEx 5 plugin for Valheim (Unity, Mono, .NET Framework 4.x). Build: dotnet build -c Release
+       Paths point to the local Valheim install and an r2modman profile; override on the command line, e.g.
+       dotnet build -c Release -p:ValheimManaged=D:\...\valheim_Data\Managed -p:BepInExCore=D:\...\BepInEx\core -->
+  <PropertyGroup>
+    <AssemblyName>VhvrComfort</AssemblyName>
+    <TargetFramework>net462</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <ValheimManaged Condition="'$(ValheimManaged)' == ''">E:\SteamLibrary\steamapps\common\Valheim\valheim_Data\Managed</ValheimManaged>
+    <BepInExCore Condition="'$(BepInExCore)' == ''">$(APPDATA)\r2modmanPlus-local\Valheim\profiles\Default\BepInEx\core</BepInExCore>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="BepInEx"><HintPath>$(BepInExCore)\BepInEx.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="0Harmony"><HintPath>$(BepInExCore)\0Harmony.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="assembly_valheim"><HintPath>$(ValheimManaged)\assembly_valheim.dll</HintPath><Private>false</Private></Reference>
+    <!-- ZInput (the game's stick reading): walking is blocked while the stick sets the split amount -->
+    <Reference Include="assembly_utils"><HintPath>$(ValheimManaged)\assembly_utils.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine"><HintPath>$(ValheimManaged)\UnityEngine.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.CoreModule"><HintPath>$(ValheimManaged)\UnityEngine.CoreModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.UIModule"><HintPath>$(ValheimManaged)\UnityEngine.UIModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.UI"><HintPath>$(ValheimManaged)\UnityEngine.UI.dll</HintPath><Private>false</Private></Reference>
+    <!-- XR input: the analog trigger (click start), the right stick (firm crouch/run), both sticks (split amount) -->
+    <Reference Include="UnityEngine.XRModule"><HintPath>$(ValheimManaged)\UnityEngine.XRModule.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+</Project>
