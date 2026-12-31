@@ -1,6 +1,10 @@
 # VHVR Comfort
 
-Small comfort fixes for playing Valheim in VR with [VHVR](https://thunderstore.io/c/valheim/p/Maynard/VHVR/).
+> **Requires VHVR 0.12.0 or newer**, which at the time of writing is only on
+> [VHVR's GitHub releases](https://github.com/brandonmousseau/vhvr-mod/releases), not yet on Thunderstore.
+> Install it by hand first, see [Installation](#installation).
+
+Small comfort fixes for playing Valheim in VR with [VHVR](https://github.com/brandonmousseau/vhvr-mod).
 Steadier laser pointer and bow, bigger radial menus, no accidental crouching, and an inventory that fits the VR panel.
 
 Every feature has its own switch. Turn off what you don't want; a feature that is off leaves VHVR and the game as they were.
@@ -26,10 +30,17 @@ Every feature has its own switch. Turn off what you don't want; a feature that i
 
 ## Installation
 
-With r2modman or Thunderstore Mod Manager: install the mod, done. Manually: put `VhvrComfort.dll` into
-`BepInEx/plugins`. Needs BepInEx and **VHVR 0.12.0 or newer** (the version with OpenXR support; at the time of
-writing it is on [VHVR's GitHub releases](https://github.com/brandonmousseau/vhvr-mod/releases)). On an older VHVR
-some features switch themselves off, see Compatibility.
+1. **VHVR 0.12.0 or newer, by hand.** Download `vhvr.zip` from
+   [VHVR's GitHub releases](https://github.com/brandonmousseau/vhvr-mod/releases) and unpack it as its instructions
+   say, **into the place you start the game from**:
+   - playing through r2modman / Thunderstore Mod Manager: into your profile folder
+     (in r2modman: Settings → Browse profile folder);
+   - playing without a mod manager: into the Valheim game folder.
+2. **This mod:** install it with r2modman / Thunderstore Mod Manager. Manually: put `VhvrComfort.dll` into
+   `BepInEx/plugins`.
+
+The order does not matter. On an older VHVR (0.11 and before) some features switch themselves off, see Compatibility.
+Once VHVR 0.12 is on Thunderstore, a new version of this mod will list it as a dependency and step 1 goes away.
 
 ## Settings
 
